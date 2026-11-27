@@ -12,9 +12,14 @@ author_profile: true
 <div class="pub-year">2026</div>
 
 <div class="pub-card">
+  <div class="pub-card__thumb-wrap">
+    <a href="http://nourhanb.github.io/images/journal-nuclear-medicine.jpg" target="_blank">
+      <img class="pub-card__thumb" src="http://nourhanb.github.io/images/journal-nuclear-medicine.jpg" alt="Paper figure">
+    </a>
+  </div>
   <div class="pub-card__body">
     <div class="pub-card__badges">
-      <span class="pub-badge pub-badge--journal">J Nucl Med 2026</span>
+      <span class="pub-badge pub-badge--journal">J Nucl Med · Nov 2026</span>
     </div>
     <div class="pub-card__title"><a href="https://jnm.snmjournals.org/content/early/2026/11/12/jnumed.126.272702.abstract" target="_blank">Prostate-Specific Membrane Antigen PET/CT Segmentation Guided by Vision Language Models Embedding Clinical Report Semantics</a></div>
     <div class="pub-card__authors">Mahan Pouromidi, <strong>Nourhan Bayasi</strong>, Rezvan Samimi, Elinaz Hosseinzadeh, Ghasemali Divband, Babak Nickkholgh, Zohreh Adinehpour, Shaghayegh Shafiee Dastgerdi, Arman Rahmim, Fereshteh Yousefirizi</div>
