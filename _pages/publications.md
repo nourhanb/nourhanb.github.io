@@ -67,6 +67,24 @@ author_profile: true
 
 <div class="pub-card">
   <div class="pub-card__thumb-wrap">
+    <a href="http://nourhanb.github.io/images/rethinking-ai.png" target="_blank">
+      <img class="pub-card__thumb" src="http://nourhanb.github.io/images/rethinking-ai.png" alt="Paper figure">
+    </a>
+  </div>
+  <div class="pub-card__body">
+    <div class="pub-card__badges">
+      <span class="pub-badge pub-badge--arxiv">arXiv</span>
+    </div>
+    <div class="pub-card__title"><a href="https://arxiv.org/pdf/2607.27428" target="_blank">Rethinking AI in Medical Imaging: Assumptions, Reality, and Reframing; Towards Physician-Centered Agentic Reasoning</a></div>
+    <div class="pub-card__authors">Arman Rahmim, <strong>Nourhan Bayasi</strong>, Xiaoxiao Li, Babak Saboury, Fereshteh Yousefirizi</div>
+    <div class="pub-card__links">
+      <a class="pub-card__link" href="https://arxiv.org/pdf/2607.27428" target="_blank">Paper</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-card">
+  <div class="pub-card__thumb-wrap">
     <a href="http://nourhanb.github.io/images/maziar_paper_2026.png" target="_blank">
       <img class="pub-card__thumb" src="http://nourhanb.github.io/images/maziar_paper_2026.png" alt="Paper figure">
     </a>
