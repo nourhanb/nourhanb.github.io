@@ -12,6 +12,37 @@ author_profile: true
 <div class="pub-year">2026</div>
 
 <div class="pub-card">
+  <div class="pub-card__body">
+    <div class="pub-card__badges">
+      <span class="pub-badge pub-badge--journal">J Nucl Med 2026</span>
+    </div>
+    <div class="pub-card__title"><a href="https://jnm.snmjournals.org/content/early/2026/11/12/jnumed.126.272702.abstract" target="_blank">Prostate-Specific Membrane Antigen PET/CT Segmentation Guided by Vision Language Models Embedding Clinical Report Semantics</a></div>
+    <div class="pub-card__authors">Mahan Pouromidi, <strong>Nourhan Bayasi</strong>, Rezvan Samimi, Elinaz Hosseinzadeh, Ghasemali Divband, Babak Nickkholgh, Zohreh Adinehpour, Shaghayegh Shafiee Dastgerdi, Arman Rahmim, Fereshteh Yousefirizi</div>
+    <div class="pub-card__links">
+      <a class="pub-card__link" href="https://jnm.snmjournals.org/content/early/2026/11/12/jnumed.126.272702.abstract" target="_blank">Paper</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-card">
+  <div class="pub-card__thumb-wrap">
+    <a href="http://nourhanb.github.io/images/clinical-sam.png" target="_blank">
+      <img class="pub-card__thumb" src="http://nourhanb.github.io/images/clinical-sam.png" alt="Paper figure">
+    </a>
+  </div>
+  <div class="pub-card__body">
+    <div class="pub-card__badges">
+      <span class="pub-badge pub-badge--journal">IEEE TMI 2026</span>
+    </div>
+    <div class="pub-card__title"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11793254" target="_blank">Clinical-SAM: Agentic Test-Time Adaptation of SAM via Physician-in-the-Loop for Clinical Tumor Segmentation</a></div>
+    <div class="pub-card__authors"><strong>Nourhan Bayasi</strong>, Jamil Fayyad, Fereshteh Yousefirizi, Arman Rahmim</div>
+    <div class="pub-card__links">
+      <a class="pub-card__link" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11793254" target="_blank">Paper</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-card">
   <div class="pub-card__thumb-wrap">
     <a href="http://nourhanb.github.io/images/maziar_paper_2026.png" target="_blank">
       <img class="pub-card__thumb" src="http://nourhanb.github.io/images/maziar_paper_2026.png" alt="Paper figure">
