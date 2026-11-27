@@ -49,6 +49,24 @@ author_profile: true
 
 <div class="pub-card">
   <div class="pub-card__thumb-wrap">
+    <a href="http://nourhanb.github.io/images/learning-to-reason.png" target="_blank">
+      <img class="pub-card__thumb" src="http://nourhanb.github.io/images/learning-to-reason.png" alt="Paper figure">
+    </a>
+  </div>
+  <div class="pub-card__body">
+    <div class="pub-card__badges">
+      <span class="pub-badge pub-badge--workshop">CLiMeM @ MICCAI 2026</span>
+    </div>
+    <div class="pub-card__title"><a href="https://papers.miccai.org/miccai-2026-sat/paper/CLiMeM_013.pdf" target="_blank">Learning to Reason Over Physician Corrections: An Interactive Agentic Framework for 3D Tumor Segmentation</a></div>
+    <div class="pub-card__authors"><strong>Nourhan Bayasi</strong>, Fereshteh Yousefirizi, Arman Rahmim</div>
+    <div class="pub-card__links">
+      <a class="pub-card__link" href="https://papers.miccai.org/miccai-2026-sat/paper/CLiMeM_013.pdf" target="_blank">Paper</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-card">
+  <div class="pub-card__thumb-wrap">
     <a href="http://nourhanb.github.io/images/maziar_paper_2026.png" target="_blank">
       <img class="pub-card__thumb" src="http://nourhanb.github.io/images/maziar_paper_2026.png" alt="Paper figure">
     </a>
